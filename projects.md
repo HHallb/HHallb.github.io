@@ -95,6 +95,24 @@ permalink: /projects/
     </div>
   </a>
 
+  <a href="/pyLSET/">
+    <div class="project-card">
+      <img src="/images/pylset_3d_polycrystal.png" alt="pyLSET" class="project-image">
+      <div class="project-content">
+        <h3 class="project-title">pyLSET</h3>
+        <p class="project-description">
+          An open-source Python package for level set simulations. Object-oriented code designed for GPU acceleration, suitable for algorithm development and scientific investigations.
+        </p>
+        <div class="project-tags">
+          <span class="tag">Python</span>
+          <span class="tag">GPU Computing</span>
+          <span class="tag">Level set</span>
+          <span class="tag">Open Source</span>
+        </div>
+      </div>
+    </div>
+  </a>
+
   <a href="/gb_mechanics/">
     <div class="project-card">
       <img src="/images/grainMesh.png" alt="Grain Boundary Mechanics" class="project-image">
