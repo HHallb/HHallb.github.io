@@ -1,8 +1,8 @@
-```yaml
+---
 layout: page
 title: pyLSET
 permalink: /pyLSET/
-```
+---
 
 # An Open-Source Python Package for Level Set Simulations
 
