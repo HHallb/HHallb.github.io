@@ -65,11 +65,11 @@
 #     part of social-links list.
 #   hide_site_feed_link: false
 
-title: Computational Microstructure Mechanics
+title: Computational Mechanics of Microstructures and Materials
 author: Håkan Hallberg
 email: 
 description: >-
-  Phase Field Crystal, Level Set, FEM, Grain Growth, Recrystallization, Grain Boundaries, Microstructure Mechanics, Phase Transformations, Metals, Ceramics, Python, Fortran
+  Phase Field Crystal, Level Set, FEM, Grain Growth, Recrystallization, Grain Boundaries, Microstructure Mechanics, Phase Transformations, Metals, Metals processing, Ceramics, Python
 
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://hhallb.github.io" # the base hostname & protocol for your site
